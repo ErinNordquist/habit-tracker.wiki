@@ -5,7 +5,7 @@ This page is a log of important lessons learned during the course of this projec
 
 - Always consider how well supported new packages are before incorporating them. I realized after incorporating flask-restful, that it is not well supported and would likely be a limiting factor in the future. 
 
-### Front End (React hooks v17)
+### Front End (React hooks v17.0.2)
 - Only store information in React state variables that, when updated, require something to change on the page. Use normal variables for other info that needs to be stored. 
 
 - Avoid saving array indices (ie passing to child as prop) relating to data associated with child from parent component if those indices can change. Use an immutable id instead and then locate the data/index associated with the child component from within the child component. 
