@@ -15,6 +15,9 @@ This page documents important why decisions I made and my reasoning behind my ch
 ## Front End
 - React Hooks
 - material-ui
+- react-router-dom
+- react-hook-form
+- axios
 
 
 
